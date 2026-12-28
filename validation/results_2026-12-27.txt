@@ -1,0 +1,65 @@
+PASS A1 facility_id unique  [1509 rows]
+PASS A2 all main facilities have coordinates
+PASS A3 coordinates inside Telangana + 60 km band
+PASS A4 trauma is a subset of main
+PASS A5 every hospital with PM-JAY trauma/burns codes is Trauma-capable  [277 with codes]
+PASS A6 counts: (868, 321, 489) main in Telangana / trauma / border  [868, 321, 489]
+PASS A7 unlocated emergency hospitals in the best-case file = 195  [195]
+PASS A8 best-case file = main file + extras
+PASS B1 zones: every main facility (except those listed in B2) + every extra, 3 bands each  [{('main', 15): 1356, ('main', 30): 1356, ('main', 60): 1356, ('sensitivity_extra', 15): 195, ('sensitivity_extra', 30): 195, ('sensitivity_extra', 60): 195}]
+PASS B2 only one main facility without zones (Badithanda)  [Govt Hospital Badithanda]
+PASS B3 zone facility ids all exist in the facility files
+PASS B4 zones nested (15 <= 30 <= 60 km2) for every facility
+PASS B5 60-min areas realistic (50-15,000 km2)  [median 5615 km2]
+PASS B6 trauma flag in zones matches facility file
+PASS C1 population file unchanged in Task 5 (rows and total)  [294,921 squares, 43,719,098 people]
+PASS C2 travel band of sampled squares matches Task 5 (main)  [99.36% of 5,000 agree; all differences within 31 m of a zone edge]
+PASS C2 travel band of sampled squares matches Task 5 (trauma)  [99.48% of 5,000 agree; all differences within 31 m of a zone edge]
+PASS C2 travel band of sampled squares matches Task 5 (sensitivity)  [99.36% of 5,000 agree; all differences within 31 m of a zone edge]
+PASS D1 state totals recomputed (main)  [97.35% within 60 min]
+PASS D2 districts add up to the state (main)
+PASS D3 every district % recomputed (main)
+PASS D1 state totals recomputed (trauma)  [95.79% within 60 min]
+PASS D2 districts add up to the state (trauma)
+PASS D3 every district % recomputed (trauma)
+PASS D1 state totals recomputed (sensitivity)  [97.36% within 60 min]
+PASS D2 districts add up to the state (sensitivity)
+PASS D3 every district % recomputed (sensitivity)
+PASS D4 trauma <= main <= best case everywhere
+PASS E1 Priority Index formula reproduces the file (districts)  [33 rows]
+PASS E1 Priority Index formula reproduces the file (mandals)  [619 rows]
+PASS E2 Priority inputs match coverage_summary (people beyond 60 min)
+PASS F1 every greedy pick is the best available at its step, gains exact  [122 picks]
+PASS F2 top 10 file = first 10 of the full ranking
+PASS F3 curve end = all useful sites together
+PASS H1 no hospital counted only because of "maternity"/"MCH" in its name  [0 found]
+PASS H2 no private "general hospital" counted as trauma-capable on its name alone
+PASS H3 every suggested site is at least 10 km from an existing trauma-capable hospital  [closest 11.4 km]
+PASS H4 mandal ranking leaves out border pieces (< 1,000 people or < 15% of the main piece)  [619 mandal areas ranked]
+PASS H5 test form answers ignored: 0 community reports used, no community dots  [{} / 0 dots]
+PASS H6 latest pipeline run status OK  [run 2026-12-27]
+PASS G 97.3% within 60 min of any emergency care  [computed 97.3]
+PASS G 95.8% within 60 min of trauma care  [computed 95.8]
+PASS G 68.0% within 15 min (any emergency)  [computed 68.0]
+PASS G 57.8% within 15 min (trauma)  [computed 57.8]
+PASS G 11.6 lakh beyond 60 min of any emergency care  [computed 11.6]
+PASS G 18.4 lakh beyond 60 min of trauma care  [computed 18.4]
+PASS G 4.37 crore people  [computed 4.37]
+PASS G Komaram Bheem Asifabad 42.4% (trauma)  [computed 42.4]
+PASS G Komaram Bheem Asifabad 71.1% (any emergency)  [computed 71.1]
+PASS G Mancherial 72.3% (trauma)  [computed 72.3]
+PASS G KB Asifabad + Mancherial = 37% of the trauma gap  [computed 37]
+PASS G 7 districts at 100% trauma coverage  [computed 7]
+PASS G 8 districts below 90% (trauma)  [computed 8]
+PASS G 24 of 619 mandal areas: more than half beyond 60 min  [computed (24, 619)]
+PASS G Best case (unlocated hospitals) 97.4%; largest district change 0.1 points  [computed (np.float64(97.4), np.float64(0.1))]
+PASS G Priority Index: KB Asifabad 100, Mancherial 62.9  [computed (np.float64(100.0), np.float64(62.9))]
+PASS G Top 3 sites reach 4.06 lakh  [computed 4.06]
+PASS G Top 3 -> trauma coverage 96.7%  [computed 96.7]
+PASS G Top 10 reach 6.61 lakh -> 97.3%  [computed (np.float64(6.61), np.float64(97.3))]
+PASS G Centres for 97 / 97.5 / 98%  [computed (6, 14, 37)]
+PASS G Ceiling 98.13% with 122 useful sites  [computed (np.float64(98.13), 122)]
+PASS G 8.2 lakh stay beyond 60 min after all sites  [computed 8.2]
+PASS G C(200,10) = 2.2 x 10^16  [computed 2.2e+16]
+
+SUMMARY: 63 of 63 checks passed
