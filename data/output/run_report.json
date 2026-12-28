@@ -1,0 +1,71 @@
+{
+  "run_date": "2026-12-27",
+  "checks": {
+    "all_in_state_points_inside_a_district": true,
+    "no_excluded_keywords_in_main": true,
+    "osm_count_change_pct": 0.0,
+    "osm_count_change_ok": true,
+    "districts_found": 33,
+    "districts_ok": true
+  },
+  "counts": {
+    "osm_facilities": 4925,
+    "osm_duplicates_merged": 71,
+    "pmjay_hospitals": 1674,
+    "pmjay_duplicate_rows_merged": 59,
+    "pmjay_matched": 282,
+    "final_facilities": 1509,
+    "main_scenario": 1357,
+    "trauma_scenario": 359,
+    "stabilisation_layer": 152,
+    "border_facilities": 490,
+    "excluded_or_unknown": 4595,
+    "unresolved_location": 213,
+    "conflicts": 0,
+    "by_level": {
+      "Trauma-capable": 359,
+      "Emergency-confirmed": 115,
+      "Likely emergency": 883,
+      "Stabilisation (primary care)": 152
+    },
+    "by_coord_accuracy": {
+      "osm": 1169,
+      "osm-health-point": 125,
+      "locality": 9,
+      "facility": 27,
+      "town": 159,
+      "town-neighbour-district": 3,
+      "town-other-district": 6,
+      "facility-neighbour-district": 5,
+      "ors-geocode": 6
+    },
+    "changes": 0,
+    "changes_by_type": {},
+    "pmjay_newly_empanelled": 0,
+    "pmjay_de_empanelled": 0,
+    "located_via": {
+      "osm_health_points": 133,
+      "osm_place_names": 151,
+      "unique_place_other_district": 6
+    },
+    "sensitivity_extra_facilities": 195,
+    "community_reports": {},
+    "community_layer": 0,
+    "verification_problems": 10,
+    "verification_locations_removed": 7,
+    "verification_by_check": {
+      "V2 locality (match)": 3,
+      "V2 locality": 1,
+      "V3 branches": 6
+    },
+    "manual_template_rows_added": 0,
+    "manual_locations_applied": 0
+  },
+  "status": "OK",
+  "warnings": [],
+  "sources": {
+    "osm_snapshot": "2026-12-27T14:03:57Z",
+    "pmjay_file": "15_December_2026.xls",
+    "pmjay_snapshot": "2026-12-15"
+  }
+}
