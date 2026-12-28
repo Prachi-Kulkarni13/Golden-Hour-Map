@@ -1,0 +1,653 @@
+level,District,Mandal,pop_outside_60,pct_outside_60,priority_index
+district,Komaram Bheem Asifabad,,386402.0,57.6,100.0
+district,Mancherial,,299983.0,27.7,62.9
+district,Bhadradri Kothagudem,,186033.0,12.7,35.1
+district,Nirmal,,108299.0,14.4,26.5
+district,Jogulamba Gadwal,,86345.0,15.7,24.8
+district,Mulugu,,46513.0,16.5,20.3
+district,Nagarkurnool,,84022.0,9.4,19.0
+district,Wanaparthy,,64570.0,10.9,17.8
+district,Adilabad,,59735.0,9.4,15.9
+district,Narayanpet,,52798.0,10.1,15.6
+district,Jagtial,,77075.0,5.5,14.7
+district,Jayashankar Bhupalpally,,45848.0,9.6,14.3
+district,Nalgonda,,75481.0,3.4,12.7
+district,Peddapalli,,51714.0,4.2,10.3
+district,Nizamabad,,45673.0,2.8,8.3
+district,Mahabubabad,,24889.0,2.9,5.7
+district,Sangareddy,,29884.0,1.5,5.2
+district,Vikarabad,,24225.0,2.3,5.1
+district,Rangareddy,,28676.0,0.6,4.2
+district,Medak,,12982.0,1.5,3.0
+district,Kamareddy,,11121.0,1.2,2.5
+district,Mahabubnagar,,10676.0,1.0,2.2
+district,Warangal,,9171.0,1.1,2.1
+district,Suryapet,,9645.0,0.7,1.9
+district,Rajanna Sircilla,,4219.0,0.6,1.1
+district,Khammam,,3660.0,0.2,0.6
+district,Hanumakonda,,0.0,0.0,0.0
+district,Hyderabad,,0.0,0.0,0.0
+district,Jangaon,,0.0,0.0,0.0
+district,Karimnagar,,0.0,0.0,0.0
+district,Medchal-Malkajgiri,,0.0,0.0,0.0
+district,Siddipet,,0.0,0.0,0.0
+district,Yadadri Bhuvanagiri,,0.0,0.0,0.0
+mandal,Komaram Bheem Asifabad,Bejjur,55875.0,100.0,100.0
+mandal,Komaram Bheem Asifabad,Dahegoan,45353.0,99.1,90.1
+mandal,Komaram Bheem Asifabad,Chintalamanepally,44855.0,100.0,90.1
+mandal,Komaram Bheem Asifabad,Koutala,40720.0,100.0,86.4
+mandal,Komaram Bheem Asifabad,Sirpur (T),32654.0,100.0,79.2
+mandal,Mancherial,Kasipet,36705.0,82.1,73.9
+mandal,Komaram Bheem Asifabad,Penchicalpet,13134.0,100.0,61.8
+mandal,Mancherial,Jannaram,38594.0,52.9,61.0
+mandal,Komaram Bheem Asifabad,Kagaznagar,46018.0,35.5,58.9
+mandal,Nirmal,Kaddam Peddur,27011.0,67.1,57.7
+mandal,Bhadradri Kothagudem,Gundala,17104.0,83.8,57.2
+mandal,Mulugu,Kannaigudem,10321.0,88.5,53.5
+mandal,Mancherial,Vemanpally,17419.0,70.7,50.9
+mandal,Komaram Bheem Asifabad,Tiryani,18188.0,66.9,49.7
+mandal,Bhadradri Kothagudem,Allapalli,7210.0,84.9,48.9
+mandal,Mancherial,Nennel,18480.0,60.9,47.0
+mandal,Bhadradri Kothagudem,Karakagudem,12616.0,70.6,46.6
+mandal,Nalgonda,Chinthapally,28993.0,37.9,44.9
+mandal,Nizamabad,Rudrangi,4685.0,79.2,43.8
+mandal,Nirmal,Dasturabad,10342.0,68.5,43.5
+mandal,Peddapalli,Manthani,28682.0,32.7,42.0
+mandal,Komaram Bheem Asifabad,Asifabad,25978.0,35.4,40.9
+mandal,Komaram Bheem Asifabad,Sirpur U,8651.0,64.6,40.0
+mandal,Mancherial,Luxettipet,22840.0,35.3,38.1
+mandal,Wanaparthy,Narwa,4976.0,67.2,38.1
+mandal,Mancherial,Kotapally,16120.0,44.6,36.7
+mandal,Mancherial,Bellampally,26164.0,25.1,36.0
+mandal,Wanaparthy,Atmakur,16406.0,39.9,34.6
+mandal,Jayashankar Bhupalpally,Bhupalpally,23671.0,26.2,34.3
+mandal,Mancherial,Bheemaram,9696.0,50.5,33.9
+mandal,Mancherial,Mandamarri,25631.0,20.4,33.1
+mandal,Komaram Bheem Asifabad,Lingapur,4353.0,58.3,33.0
+mandal,Nagarkurnool,Padara,6508.0,54.0,32.8
+mandal,Bhadradri Kothagudem,Dummugudem,23933.0,22.0,32.4
+mandal,Nagarkurnool,Amrabad,13344.0,40.0,31.9
+mandal,Mancherial,Jaipur,19380.0,28.4,31.5
+mandal,Jayashankar Bhupalpally,Palimela,2717.0,57.2,31.0
+mandal,Narayanpet,Narwa,11739.0,39.9,30.5
+mandal,Jagtial,Beerpur,10885.0,41.6,30.5
+mandal,Jagtial,Dharmapuri,21318.0,21.9,30.0
+mandal,Jogulamba Gadwal,Dharoor,19472.0,25.1,30.0
+mandal,Bhadradri Kothagudem,Cherla,17756.0,27.7,29.7
+mandal,Komaram Bheem Asifabad,Jainoor,11394.0,38.2,29.3
+mandal,Jagtial,Raikal,19908.0,22.1,28.9
+mandal,Bhadradri Kothagudem,Pinapaka,11077.0,37.2,28.5
+mandal,Jogulamba Gadwal,Waddepally,14658.0,29.0,27.6
+mandal,Nirmal,Kubeer,13389.0,31.3,27.6
+mandal,Komaram Bheem Asifabad,Rebbena,17066.0,24.3,27.4
+mandal,Mancherial,Kannepally,7652.0,40.0,26.8
+mandal,Mahabubabad,Kothaguda,10857.0,33.3,26.4
+mandal,Mancherial,Hajipur,12923.0,29.5,26.3
+mandal,Nalgonda,Chandampeta,7711.0,37.4,25.6
+mandal,Nalgonda,Neredugommu,4389.0,42.4,25.1
+mandal,Adilabad,Bazarhatnoor,5710.0,38.9,24.6
+mandal,Adilabad,Utnoor,14469.0,22.6,24.2
+mandal,Bhadradri Kothagudem,Wajedu,9756.0,30.8,24.1
+mandal,Wanaparthy,Madanapur,8482.0,32.6,23.9
+mandal,Mancherial,Bheemini,4323.0,40.0,23.9
+mandal,Mancherial,Tandur,10517.0,28.3,23.6
+mandal,Nizamabad,Nandipet,13823.0,22.1,23.4
+mandal,Nirmal,Pembi,4719.0,38.2,23.3
+mandal,Adilabad,Sirikonda,6803.0,34.2,23.2
+mandal,Bhadradri Kothagudem,Dammapeta,11508.0,25.6,23.1
+mandal,Narayanpet,Maganoor,8820.0,30.4,23.1
+mandal,Mulugu,Mangapet,13947.0,21.0,23.0
+mandal,Vikarabad,Basheerabad,13745.0,20.9,22.7
+mandal,Sangareddy,Raikode,8778.0,29.6,22.7
+mandal,Wanaparthy,Amarchintha,6350.0,34.0,22.7
+mandal,Mancherial,Chennur,13945.0,19.6,22.3
+mandal,Komaram Bheem Asifabad,Wankidi,10413.0,25.6,22.1
+mandal,Jagtial,Sarangapur,9827.0,26.7,22.1
+mandal,Nirmal,Khanapur,11649.0,22.8,21.8
+mandal,Nagarkurnool,Vangoor,14025.0,18.2,21.7
+mandal,Nirmal,Kuntala,7562.0,29.6,21.6
+mandal,Adilabad,Neradigonda,6275.0,29.7,20.5
+mandal,Mancherial,Dandepally,12734.0,17.8,20.3
+mandal,Bhadradri Kothagudem,Aswaraopeta,14281.0,13.8,19.7
+mandal,Nirmal,Lokeswaram,7012.0,26.1,19.3
+mandal,Rajanna Sircilla,Rudrangi,1926.0,35.1,19.3
+mandal,Bhadradri Kothagudem,Venkatapuram,8716.0,22.8,19.2
+mandal,Nagarkurnool,Kalwakurthy,12775.0,15.3,19.1
+mandal,Jogulamba Gadwal,Itikyala,10163.0,20.0,19.1
+mandal,Nalgonda,Gundlapally,11665.0,17.1,19.0
+mandal,Rangareddy,Jilled Chowdergudem,6280.0,26.0,18.6
+mandal,Wanaparthy,Kothakota,11007.0,17.4,18.5
+mandal,Nagarkurnool,Urkonda,3726.0,29.7,18.2
+mandal,Bhadradri Kothagudem,Tekulapalli,7135.0,23.4,18.1
+mandal,Wanaparthy,Pebbair,9471.0,18.3,17.6
+mandal,Sangareddy,Kangti,6383.0,23.0,17.2
+mandal,Peddapalli,Mutharam (Manthani),6308.0,23.1,17.2
+mandal,Peddapalli,Ramagiri,12542.0,11.0,16.7
+mandal,Narayanpet,Makthal,10990.0,13.5,16.6
+mandal,Rangareddy,Madgul,8877.0,16.4,16.1
+mandal,Bhadradri Kothagudem,Manuguru,10187.0,13.8,16.0
+mandal,Nirmal,Tanoor,6158.0,19.7,15.4
+mandal,Jogulamba Gadwal,Alampur,6032.0,19.6,15.2
+mandal,Adilabad,Gudihatnoor,4814.0,21.8,15.2
+mandal,Adilabad,Ichoda,6446.0,18.6,15.1
+mandal,Mahabubnagar,Urkonda,1509.0,27.5,15.1
+mandal,Narayanpet,Krishna,5573.0,19.3,14.6
+mandal,Nagarkurnool,Balmoor,6101.0,17.8,14.4
+mandal,Jogulamba Gadwal,Ghattu,8774.0,12.7,14.2
+mandal,Nalgonda,Devarakonda,9827.0,10.1,13.8
+mandal,Narayanpet,Damargidda,6373.0,16.1,13.8
+mandal,Sangareddy,Vatpally,4261.0,20.0,13.8
+mandal,Nalgonda,Marriguda,7353.0,13.7,13.4
+mandal,Adilabad,Boath,5903.0,16.3,13.4
+mandal,Jogulamba Gadwal,Gadwal,9851.0,9.0,13.3
+mandal,Wanaparthy,Chinnambavi,3210.0,20.4,13.1
+mandal,Mahabubnagar,Chinnachintakunta,5447.0,16.3,13.0
+mandal,Mahabubabad,Gudur,6870.0,13.5,12.9
+mandal,Kamareddy,Jukkal,5554.0,15.6,12.8
+mandal,Jogulamba Gadwal,Ieeja,7079.0,12.7,12.7
+mandal,Jagtial,Jagitial Rural,8612.0,9.8,12.6
+mandal,Warangal,Nallabelli,6295.0,13.7,12.5
+mandal,Suryapet,Chinthalapalem,6947.0,10.9,11.7
+mandal,Nagarkurnool,Uppununthala,5155.0,14.2,11.7
+mandal,Bhadradri Kothagudem,Burgampahad,8622.0,7.6,11.5
+mandal,Nirmal,Dilawarpur,3836.0,16.2,11.5
+mandal,Vikarabad,Kodangal,6175.0,11.5,11.3
+mandal,Sangareddy,Munipally,5009.0,13.7,11.3
+mandal,Medak,Papannapet,5423.0,12.7,11.2
+mandal,Mahabubabad,Gangaram,1854.0,19.0,11.2
+mandal,Jayashankar Bhupalpally,Mutharam Mahadevpur,4133.0,14.9,11.1
+mandal,Mulugu,Mulug,6621.0,10.1,11.0
+mandal,Jayashankar Bhupalpally,Malharrao,4449.0,13.1,10.5
+mandal,Bhadradri Kothagudem,Aswapuram,7172.0,8.0,10.4
+mandal,Medak,Kulcharam,4418.0,12.7,10.3
+mandal,Mahabubabad,Bayyaram,4286.0,12.9,10.3
+mandal,Narayanpet,Marikal,4647.0,11.6,10.0
+mandal,Adilabad,Narnoor,4755.0,11.3,9.9
+mandal,Mulugu,Govindaraopet,3095.0,14.3,9.9
+mandal,Mulugu,Tadvai,3768.0,12.7,9.7
+mandal,Nirmal,Narsapur G,3018.0,13.8,9.6
+mandal,Kamareddy,Yellareddy,4730.0,10.5,9.5
+mandal,Nagarkurnool,Achampet,5924.0,7.9,9.3
+mandal,Nizamabad,Armoor,7384.0,5.1,9.2
+mandal,Nizamabad,Balkonda,3661.0,11.7,9.1
+mandal,Mulugu,Eturunagaram,3606.0,11.8,9.1
+mandal,Bhadradri Kothagudem,Laxmidevipalli,4695.0,9.6,9.0
+mandal,Wanaparthy,Chinnachintakunta,1265.0,15.8,9.0
+mandal,Nizamabad,Kammarpally,4908.0,9.1,8.9
+mandal,Nizamabad,Mupkal,2842.0,12.6,8.8
+mandal,Nirmal,Sarangapur,4986.0,8.2,8.6
+mandal,Nirmal,Mamada,4073.0,9.6,8.4
+mandal,Jogulamba Gadwal,Undavelly,3172.0,10.9,8.3
+mandal,Jayashankar Bhupalpally,Kataram,4514.0,7.9,8.0
+mandal,Mahabubnagar,Kulkacharla,1587.0,13.1,8.0
+mandal,Mulugu,Venkatapur,4326.0,8.1,7.9
+mandal,Bhadradri Kothagudem,Mulkalapally,4076.0,7.4,7.3
+mandal,Rangareddy,Manchal,4596.0,6.1,7.2
+mandal,Rangareddy,Yacharam,4561.0,6.3,7.2
+mandal,Jayashankar Bhupalpally,Mahadevpur,3693.0,7.7,7.2
+mandal,Rangareddy,Kondurg,3041.0,8.9,7.2
+mandal,Adilabad,Inderavelly,2559.0,9.9,7.2
+mandal,Nagarkurnool,Pentlavelli,1669.0,11.5,7.2
+mandal,Komaram Bheem Asifabad,Kerameri,2791.0,9.1,7.0
+mandal,Nagarkurnool,Lingal,2751.0,8.6,6.8
+mandal,Nizamabad,Sirikonda,3696.0,6.7,6.7
+mandal,Medak,Tekmal,2546.0,8.4,6.5
+mandal,Bhadradri Kothagudem,Yellandu,4357.0,5.1,6.4
+mandal,Rangareddy,Nawabpet,1283.0,10.5,6.4
+mandal,Nagarkurnool,Telkapally,3208.0,6.3,6.0
+mandal,Jogulamba Gadwal,Manopad,2258.0,7.9,6.0
+mandal,Nirmal,Soan,1906.0,8.1,5.8
+mandal,Nizamabad,Bheemgal,3351.0,5.0,5.5
+mandal,Nagarkurnool,Kollapur,3258.0,5.1,5.5
+mandal,Bhadradri Kothagudem,Palvoncha,4638.0,2.3,5.3
+mandal,Sangareddy,Andole,2721.0,5.3,5.1
+mandal,Nagarkurnool,Thimmajipet,1935.0,5.8,4.6
+mandal,Jagtial,Mallapur,2754.0,3.6,4.3
+mandal,Suryapet,Mattampally,2698.0,3.8,4.3
+mandal,Jagtial,Kathlapur,2402.0,4.3,4.3
+mandal,Nalgonda,Pedda Adesherlapally,2018.0,5.0,4.3
+mandal,Warangal,Khanapur,1624.0,4.9,3.9
+mandal,Khammam,Sathupalli,2740.0,2.5,3.7
+mandal,Nagarkurnool,Weepangandla,426.0,6.7,3.7
+mandal,Nalgonda,Peddavoora,2220.0,3.1,3.5
+mandal,Vikarabad,Yelal,1895.0,3.6,3.5
+mandal,Narayanpet,Narayanpet,2108.0,2.7,3.2
+mandal,Narayanpet,Kosgi,1770.0,2.9,3.0
+mandal,Rajanna Sircilla,Chandurthi,1476.0,3.3,3.0
+mandal,Nagarkurnool,Tadoor,1439.0,3.5,3.0
+mandal,Nizamabad,Mendora,1166.0,3.9,3.0
+mandal,Jayashankar Bhupalpally,Chityal,1241.0,3.0,2.6
+mandal,Nirmal,Nirmal Rural,1072.0,3.2,2.6
+mandal,Bhadradri Kothagudem,Annapureddypalli,926.0,3.5,2.6
+mandal,Nalgonda,Nampally,1146.0,2.7,2.4
+mandal,Adilabad,Talamadugu,860.0,2.8,2.2
+mandal,Peddapalli,Ramagundam,1998.0,0.7,2.1
+mandal,Nirmal,Bhainsa,1416.0,1.6,2.1
+mandal,Peddapalli,Srirampur,1205.0,2.0,2.1
+mandal,Vikarabad,Kulkacharla,1056.0,1.9,1.9
+mandal,Mahabubnagar,Nawabpet,924.0,2.1,1.9
+mandal,Vikarabad,Bomaraspeta,1076.0,1.6,1.8
+mandal,Sangareddy,Pulkal,980.0,1.9,1.8
+mandal,Mancherial,Naspur,1085.0,1.2,1.6
+mandal,Jayashankar Bhupalpally,Tekumatla,628.0,2.1,1.6
+mandal,Sangareddy,Mogudampally,590.0,2.2,1.6
+mandal,Sangareddy,Jharasangam,628.0,1.9,1.5
+mandal,Nagarkurnool,Peddakothapally,607.0,1.1,1.1
+mandal,Kamareddy,Lingampet,521.0,1.2,1.1
+mandal,Jayashankar Bhupalpally,Ghanpur (Mulug),530.0,1.1,1.0
+mandal,Medak,Alladurg,313.0,1.4,1.0
+mandal,Kamareddy,Pedda Kodapgal,298.0,1.5,1.0
+mandal,Wanaparthy,Wanaparthy,687.0,0.6,0.9
+mandal,Mahabubnagar,Midjil,410.0,1.0,0.9
+mandal,Rajanna Sircilla,Konaraopet,427.0,0.8,0.8
+mandal,Mahabubabad,Mahabubabad,534.0,0.4,0.7
+mandal,Nagarkurnool,Nagarkurnool,448.0,0.5,0.7
+mandal,Warangal,Gudur,174.0,1.0,0.7
+mandal,Mahabubnagar,Thimmajipet,124.0,1.0,0.6
+mandal,Sangareddy,Nyalkal,305.0,0.5,0.5
+mandal,Jagtial,Buggaram,201.0,0.7,0.5
+mandal,Wanaparthy,Weepangandla,196.0,0.5,0.4
+mandal,Adilabad,Bela,178.0,0.4,0.4
+mandal,Nalgonda,Kondamallepally,136.0,0.5,0.4
+mandal,Jagtial,Jagitial,164.0,0.1,0.2
+mandal,Bhadradri Kothagudem,Kothagudem,152.0,0.2,0.2
+mandal,Bhadradri Kothagudem,Bhadrachalam,109.0,0.3,0.2
+mandal,Vikarabad,Doulathabad,90.0,0.2,0.2
+mandal,Nirmal,Laxmanchanda,56.0,0.2,0.2
+mandal,Medak,Kowdipally,22.0,0.0,0.0
+mandal,Kamareddy,Gandhari,18.0,0.0,0.0
+mandal,Adilabad,Mavala,16.0,0.0,0.0
+mandal,Mancherial,Mancherial,12.0,0.0,0.0
+mandal,Adilabad,Adilabad Urban,0.0,0.0,0.0
+mandal,Adilabad,Aidilabad Rural,0.0,0.0,0.0
+mandal,Adilabad,Bheempur,0.0,0.0,0.0
+mandal,Adilabad,Jainath,0.0,0.0,0.0
+mandal,Adilabad,Tamsi,0.0,0.0,0.0
+mandal,Bhadradri Kothagudem,Chandrugonda,0.0,0.0,0.0
+mandal,Bhadradri Kothagudem,Chunchupalli,0.0,0.0,0.0
+mandal,Bhadradri Kothagudem,Julurpadu,0.0,0.0,0.0
+mandal,Bhadradri Kothagudem,Sujathanagar,0.0,0.0,0.0
+mandal,Hanumakonda,Chilpur,0.0,0.0,0.0
+mandal,Hanumakonda,Damera,0.0,0.0,0.0
+mandal,Hanumakonda,Dharmasagar,0.0,0.0,0.0
+mandal,Hanumakonda,Hanamkonda,0.0,0.0,0.0
+mandal,Hanumakonda,Hasanparthy,0.0,0.0,0.0
+mandal,Hanumakonda,Inavole,0.0,0.0,0.0
+mandal,Hanumakonda,Kamalapur,0.0,0.0,0.0
+mandal,Hanumakonda,Khazipet,0.0,0.0,0.0
+mandal,Hanumakonda,Khila Warangal,0.0,0.0,0.0
+mandal,Hanumakonda,Velair,0.0,0.0,0.0
+mandal,Hanumakonda,Warangal,0.0,0.0,0.0
+mandal,Hyderabad,Amberpet,0.0,0.0,0.0
+mandal,Hyderabad,Ameerpet,0.0,0.0,0.0
+mandal,Hyderabad,Asif Nagar,0.0,0.0,0.0
+mandal,Hyderabad,Bahadurpura,0.0,0.0,0.0
+mandal,Hyderabad,Balanagar,0.0,0.0,0.0
+mandal,Hyderabad,Bandlaguda,0.0,0.0,0.0
+mandal,Hyderabad,Charminar,0.0,0.0,0.0
+mandal,Hyderabad,Gandipet,0.0,0.0,0.0
+mandal,Hyderabad,Golconda,0.0,0.0,0.0
+mandal,Hyderabad,Himayatnagar,0.0,0.0,0.0
+mandal,Hyderabad,Kapra,0.0,0.0,0.0
+mandal,Hyderabad,Khairatabad,0.0,0.0,0.0
+mandal,Hyderabad,Malkajgiri,0.0,0.0,0.0
+mandal,Hyderabad,Marredpally,0.0,0.0,0.0
+mandal,Hyderabad,Musheerabad,0.0,0.0,0.0
+mandal,Hyderabad,Nampally,0.0,0.0,0.0
+mandal,Hyderabad,Qutballapur,0.0,0.0,0.0
+mandal,Hyderabad,Saidabad,0.0,0.0,0.0
+mandal,Hyderabad,Saroornagar,0.0,0.0,0.0
+mandal,Hyderabad,Secunderabad,0.0,0.0,0.0
+mandal,Hyderabad,Serilingampally,0.0,0.0,0.0
+mandal,Hyderabad,Shaikpet,0.0,0.0,0.0
+mandal,Hyderabad,Tirumalgiri,0.0,0.0,0.0
+mandal,Hyderabad,Uppal,0.0,0.0,0.0
+mandal,Jagtial,Gollapalli,0.0,0.0,0.0
+mandal,Jagtial,Ibrahimpatnam,0.0,0.0,0.0
+mandal,Jagtial,Kodimial,0.0,0.0,0.0
+mandal,Jagtial,Korutla,0.0,0.0,0.0
+mandal,Jagtial,Mallial,0.0,0.0,0.0
+mandal,Jagtial,Medipalli,0.0,0.0,0.0
+mandal,Jagtial,Metpalli,0.0,0.0,0.0
+mandal,Jagtial,Pegadapalli,0.0,0.0,0.0
+mandal,Jagtial,Velgatur,0.0,0.0,0.0
+mandal,Jangaon,Bachannapet,0.0,0.0,0.0
+mandal,Jangaon,Bheemadevarpalli,0.0,0.0,0.0
+mandal,Jangaon,Chilpur,0.0,0.0,0.0
+mandal,Jangaon,Devaruppula,0.0,0.0,0.0
+mandal,Jangaon,Elkathurthy,0.0,0.0,0.0
+mandal,Jangaon,Ghanpur (Station),0.0,0.0,0.0
+mandal,Jangaon,Jangoan,0.0,0.0,0.0
+mandal,Jangaon,Kodakandla,0.0,0.0,0.0
+mandal,Jangaon,Lingalaghanpur,0.0,0.0,0.0
+mandal,Jangaon,Narmetta,0.0,0.0,0.0
+mandal,Jangaon,Palakurthy,0.0,0.0,0.0
+mandal,Jangaon,Ragunathpally,0.0,0.0,0.0
+mandal,Jangaon,Tharigoppula,0.0,0.0,0.0
+mandal,Jangaon,V.Saidapur,0.0,0.0,0.0
+mandal,Jangaon,Zaffergadh,0.0,0.0,0.0
+mandal,Jayashankar Bhupalpally,Mogullapally,0.0,0.0,0.0
+mandal,Jayashankar Bhupalpally,Regonda,0.0,0.0,0.0
+mandal,Jogulamba Gadwal,Maldakal,0.0,0.0,0.0
+mandal,Kamareddy,Banswada,0.0,0.0,0.0
+mandal,Kamareddy,Bhiknoor,0.0,0.0,0.0
+mandal,Kamareddy,Bibipet,0.0,0.0,0.0
+mandal,Kamareddy,Bichkunda,0.0,0.0,0.0
+mandal,Kamareddy,Birkur,0.0,0.0,0.0
+mandal,Kamareddy,Domakonda,0.0,0.0,0.0
+mandal,Kamareddy,Kamareddy,0.0,0.0,0.0
+mandal,Kamareddy,Machareddy,0.0,0.0,0.0
+mandal,Kamareddy,Madnoor,0.0,0.0,0.0
+mandal,Kamareddy,Nagireddypet,0.0,0.0,0.0
+mandal,Kamareddy,Nasurullabad,0.0,0.0,0.0
+mandal,Kamareddy,Nizamsagar,0.0,0.0,0.0
+mandal,Kamareddy,Pitlam,0.0,0.0,0.0
+mandal,Kamareddy,Rajampet,0.0,0.0,0.0
+mandal,Kamareddy,Ramareddy,0.0,0.0,0.0
+mandal,Kamareddy,Sadashivanagar,0.0,0.0,0.0
+mandal,Kamareddy,Tadwai,0.0,0.0,0.0
+mandal,Karimnagar,Chigurumamidi,0.0,0.0,0.0
+mandal,Karimnagar,Choppadandi,0.0,0.0,0.0
+mandal,Karimnagar,Ellandakunta,0.0,0.0,0.0
+mandal,Karimnagar,Gangadhara,0.0,0.0,0.0
+mandal,Karimnagar,Ganneruvaram,0.0,0.0,0.0
+mandal,Karimnagar,Huzurabad,0.0,0.0,0.0
+mandal,Karimnagar,Jammikunta,0.0,0.0,0.0
+mandal,Karimnagar,Karimnagar,0.0,0.0,0.0
+mandal,Karimnagar,Karimnagar Rural,0.0,0.0,0.0
+mandal,Karimnagar,Kothapally,0.0,0.0,0.0
+mandal,Karimnagar,Manakondur,0.0,0.0,0.0
+mandal,Karimnagar,Ramadugu,0.0,0.0,0.0
+mandal,Karimnagar,Shankarapatnam,0.0,0.0,0.0
+mandal,Karimnagar,Thimmapur Lmd,0.0,0.0,0.0
+mandal,Karimnagar,V.Saidapur,0.0,0.0,0.0
+mandal,Karimnagar,Veenavanka,0.0,0.0,0.0
+mandal,Khammam,Bonakal,0.0,0.0,0.0
+mandal,Khammam,Chinthakani,0.0,0.0,0.0
+mandal,Khammam,Enkoor,0.0,0.0,0.0
+mandal,Khammam,Garla,0.0,0.0,0.0
+mandal,Khammam,Kalluru,0.0,0.0,0.0
+mandal,Khammam,Kamepalli,0.0,0.0,0.0
+mandal,Khammam,Khammam (Rural),0.0,0.0,0.0
+mandal,Khammam,Khammam Urban,0.0,0.0,0.0
+mandal,Khammam,Konijerla,0.0,0.0,0.0
+mandal,Khammam,Kusumanchi,0.0,0.0,0.0
+mandal,Khammam,Madhira,0.0,0.0,0.0
+mandal,Khammam,Mudigonda,0.0,0.0,0.0
+mandal,Khammam,Nelakondapalli,0.0,0.0,0.0
+mandal,Khammam,Penuballi,0.0,0.0,0.0
+mandal,Khammam,Raghunadhapalem,0.0,0.0,0.0
+mandal,Khammam,Singareni,0.0,0.0,0.0
+mandal,Khammam,Thallada,0.0,0.0,0.0
+mandal,Khammam,Tirumalayapalem,0.0,0.0,0.0
+mandal,Khammam,Vemsoor,0.0,0.0,0.0
+mandal,Khammam,Wyra,0.0,0.0,0.0
+mandal,Khammam,Yerrupalem,0.0,0.0,0.0
+mandal,Mahabubabad,Chinnagudur,0.0,0.0,0.0
+mandal,Mahabubabad,Danthalapalle,0.0,0.0,0.0
+mandal,Mahabubabad,Dornakal,0.0,0.0,0.0
+mandal,Mahabubabad,Garla,0.0,0.0,0.0
+mandal,Mahabubabad,Kesamudram,0.0,0.0,0.0
+mandal,Mahabubabad,Kuravi,0.0,0.0,0.0
+mandal,Mahabubabad,Maripeda,0.0,0.0,0.0
+mandal,Mahabubabad,Narsimhulapet,0.0,0.0,0.0
+mandal,Mahabubabad,Nellikudur,0.0,0.0,0.0
+mandal,Mahabubabad,Peddavangara,0.0,0.0,0.0
+mandal,Mahabubabad,Thorrur,0.0,0.0,0.0
+mandal,Mahabubnagar,Addakal,0.0,0.0,0.0
+mandal,Mahabubnagar,Balanagar,0.0,0.0,0.0
+mandal,Mahabubnagar,Bhoothpur,0.0,0.0,0.0
+mandal,Mahabubnagar,Devarakadra,0.0,0.0,0.0
+mandal,Mahabubnagar,Gandeed,0.0,0.0,0.0
+mandal,Mahabubnagar,Ghanpur,0.0,0.0,0.0
+mandal,Mahabubnagar,Hanwada,0.0,0.0,0.0
+mandal,Mahabubnagar,Jadcherla,0.0,0.0,0.0
+mandal,Mahabubnagar,Koilkonda,0.0,0.0,0.0
+mandal,Mahabubnagar,Mahabubnagar Rural,0.0,0.0,0.0
+mandal,Mahabubnagar,Mahabubnagar Urban,0.0,0.0,0.0
+mandal,Mahabubnagar,Peddamandadi,0.0,0.0,0.0
+mandal,Mahabubnagar,Rajapur,0.0,0.0,0.0
+mandal,Medak,Chegunta,0.0,0.0,0.0
+mandal,Medak,Havelighanapur,0.0,0.0,0.0
+mandal,Medak,Manoharabad,0.0,0.0,0.0
+mandal,Medak,Medak,0.0,0.0,0.0
+mandal,Medak,Narsapur,0.0,0.0,0.0
+mandal,Medak,Narsingi,0.0,0.0,0.0
+mandal,Medak,Nizampet,0.0,0.0,0.0
+mandal,Medak,Ramayampet,0.0,0.0,0.0
+mandal,Medak,Regode,0.0,0.0,0.0
+mandal,Medak,Shankarampet (A),0.0,0.0,0.0
+mandal,Medak,Shankarampet (R),0.0,0.0,0.0
+mandal,Medak,Shivampet,0.0,0.0,0.0
+mandal,Medak,Toopran,0.0,0.0,0.0
+mandal,Medak,Yeldurthy,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Alwal,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Bachupally,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Gandimaisamma Dundigal,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Ghatkesar,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Kapra,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Keesara,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Kukatpally,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Malkajgiri,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Medchal,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Medipally,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Muduchinthalapally,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Qutballapur,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Saroornagar,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Serilingampally,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Shamirpet,0.0,0.0,0.0
+mandal,Medchal-Malkajgiri,Uppal,0.0,0.0,0.0
+mandal,Nagarkurnool,Bijinapally,0.0,0.0,0.0
+mandal,Nagarkurnool,Kodair,0.0,0.0,0.0
+mandal,Nagarkurnool,Revally,0.0,0.0,0.0
+mandal,Nagarkurnool,Veldanda,0.0,0.0,0.0
+mandal,Nalgonda,Adavidevulapalli,0.0,0.0,0.0
+mandal,Nalgonda,Anumula,0.0,0.0,0.0
+mandal,Nalgonda,Chandur,0.0,0.0,0.0
+mandal,Nalgonda,Chityal,0.0,0.0,0.0
+mandal,Nalgonda,Dameracherla,0.0,0.0,0.0
+mandal,Nalgonda,Gurrampode,0.0,0.0,0.0
+mandal,Nalgonda,Kanagal,0.0,0.0,0.0
+mandal,Nalgonda,Kattangur,0.0,0.0,0.0
+mandal,Nalgonda,Kethepally,0.0,0.0,0.0
+mandal,Nalgonda,Madugulapally,0.0,0.0,0.0
+mandal,Nalgonda,Miryalaguda,0.0,0.0,0.0
+mandal,Nalgonda,Munugode,0.0,0.0,0.0
+mandal,Nalgonda,Nakrekal,0.0,0.0,0.0
+mandal,Nalgonda,Nalgonda,0.0,0.0,0.0
+mandal,Nalgonda,Narketpally,0.0,0.0,0.0
+mandal,Nalgonda,Nereducherla,0.0,0.0,0.0
+mandal,Nalgonda,Nidmanoor,0.0,0.0,0.0
+mandal,Nalgonda,Shaligouraram,0.0,0.0,0.0
+mandal,Nalgonda,Thipparthy,0.0,0.0,0.0
+mandal,Nalgonda,Tirumalagiri Sagar,0.0,0.0,0.0
+mandal,Nalgonda,Tripuraram,0.0,0.0,0.0
+mandal,Nalgonda,Vemulapally,0.0,0.0,0.0
+mandal,Narayanpet,Dhanwada,0.0,0.0,0.0
+mandal,Narayanpet,Maddur,0.0,0.0,0.0
+mandal,Narayanpet,Utkoor,0.0,0.0,0.0
+mandal,Nirmal,Basar,0.0,0.0,0.0
+mandal,Nirmal,Mudhole,0.0,0.0,0.0
+mandal,Nirmal,Nirmal U,0.0,0.0,0.0
+mandal,Nizamabad,Bodhan,0.0,0.0,0.0
+mandal,Nizamabad,Dharpally,0.0,0.0,0.0
+mandal,Nizamabad,Dichpally,0.0,0.0,0.0
+mandal,Nizamabad,Indalwai,0.0,0.0,0.0
+mandal,Nizamabad,Jakranpally,0.0,0.0,0.0
+mandal,Nizamabad,Kotagiri,0.0,0.0,0.0
+mandal,Nizamabad,Makloor,0.0,0.0,0.0
+mandal,Nizamabad,Morthad,0.0,0.0,0.0
+mandal,Nizamabad,Mosara,0.0,0.0,0.0
+mandal,Nizamabad,Mugpal,0.0,0.0,0.0
+mandal,Nizamabad,Navipet,0.0,0.0,0.0
+mandal,Nizamabad,Nizamabad North,0.0,0.0,0.0
+mandal,Nizamabad,Nizamabad Rural,0.0,0.0,0.0
+mandal,Nizamabad,Nizamabad South,0.0,0.0,0.0
+mandal,Nizamabad,Renjal,0.0,0.0,0.0
+mandal,Nizamabad,Rudrur,0.0,0.0,0.0
+mandal,Nizamabad,Vailpoor,0.0,0.0,0.0
+mandal,Nizamabad,Varni,0.0,0.0,0.0
+mandal,Nizamabad,Yedapally,0.0,0.0,0.0
+mandal,Nizamabad,Yergatla,0.0,0.0,0.0
+mandal,Peddapalli,Anthergaon,0.0,0.0,0.0
+mandal,Peddapalli,Dharmaram,0.0,0.0,0.0
+mandal,Peddapalli,Eligaid,0.0,0.0,0.0
+mandal,Peddapalli,Julapalli,0.0,0.0,0.0
+mandal,Peddapalli,Kamanpur,0.0,0.0,0.0
+mandal,Peddapalli,Odela,0.0,0.0,0.0
+mandal,Peddapalli,Palakurthy,0.0,0.0,0.0
+mandal,Peddapalli,Peddapalli,0.0,0.0,0.0
+mandal,Peddapalli,Sulthanabad,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Boinpalli,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Gambhiraopet,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Illanthakunta,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Mustabad,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Sircilla,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Thangallapalli,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Veernapalli,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Vemulawada,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Vemulawada Rural,0.0,0.0,0.0
+mandal,Rajanna Sircilla,Yellareddipet,0.0,0.0,0.0
+mandal,Rangareddy,Abdullapurmet,0.0,0.0,0.0
+mandal,Rangareddy,Amangal,0.0,0.0,0.0
+mandal,Rangareddy,Balapur,0.0,0.0,0.0
+mandal,Rangareddy,Bandlaguda,0.0,0.0,0.0
+mandal,Rangareddy,Chevella,0.0,0.0,0.0
+mandal,Rangareddy,Farooqnagar,0.0,0.0,0.0
+mandal,Rangareddy,Gandipet,0.0,0.0,0.0
+mandal,Rangareddy,Golconda,0.0,0.0,0.0
+mandal,Rangareddy,Hayathnagar,0.0,0.0,0.0
+mandal,Rangareddy,Ibrahimpatnam,0.0,0.0,0.0
+mandal,Rangareddy,Kadthal,0.0,0.0,0.0
+mandal,Rangareddy,Kandukur,0.0,0.0,0.0
+mandal,Rangareddy,Keshampet,0.0,0.0,0.0
+mandal,Rangareddy,Kothur,0.0,0.0,0.0
+mandal,Rangareddy,Maheshwaram,0.0,0.0,0.0
+mandal,Rangareddy,Moinabad,0.0,0.0,0.0
+mandal,Rangareddy,Nandigama,0.0,0.0,0.0
+mandal,Rangareddy,Rajendranagar,0.0,0.0,0.0
+mandal,Rangareddy,Saroornagar,0.0,0.0,0.0
+mandal,Rangareddy,Serilingampally,0.0,0.0,0.0
+mandal,Rangareddy,Shabad,0.0,0.0,0.0
+mandal,Rangareddy,Shamshabad,0.0,0.0,0.0
+mandal,Rangareddy,Shankarpalle,0.0,0.0,0.0
+mandal,Rangareddy,Thalakondapally,0.0,0.0,0.0
+mandal,Rangareddy,Urkonda,0.0,0.0,0.0
+mandal,Rangareddy,Veldanda,0.0,0.0,0.0
+mandal,Sangareddy,Ameenpur,0.0,0.0,0.0
+mandal,Sangareddy,Gummadidala,0.0,0.0,0.0
+mandal,Sangareddy,Hathnoora,0.0,0.0,0.0
+mandal,Sangareddy,Jinnaram,0.0,0.0,0.0
+mandal,Sangareddy,Kalher,0.0,0.0,0.0
+mandal,Sangareddy,Kandi,0.0,0.0,0.0
+mandal,Sangareddy,Kohir,0.0,0.0,0.0
+mandal,Sangareddy,Kondapur,0.0,0.0,0.0
+mandal,Sangareddy,Manoor,0.0,0.0,0.0
+mandal,Sangareddy,Nagalgidda,0.0,0.0,0.0
+mandal,Sangareddy,Narayankhed,0.0,0.0,0.0
+mandal,Sangareddy,Patancheru,0.0,0.0,0.0
+mandal,Sangareddy,Ramchandrapuram,0.0,0.0,0.0
+mandal,Sangareddy,Sadasivpet,0.0,0.0,0.0
+mandal,Sangareddy,Sangareddy,0.0,0.0,0.0
+mandal,Sangareddy,Sirgapoor,0.0,0.0,0.0
+mandal,Sangareddy,Zahirabad,0.0,0.0,0.0
+mandal,Siddipet,Akkannapet,0.0,0.0,0.0
+mandal,Siddipet,Bejjanki,0.0,0.0,0.0
+mandal,Siddipet,Cherial,0.0,0.0,0.0
+mandal,Siddipet,Chigurumamidi,0.0,0.0,0.0
+mandal,Siddipet,Chinnakodur,0.0,0.0,0.0
+mandal,Siddipet,Doultabad,0.0,0.0,0.0
+mandal,Siddipet,Dubbak,0.0,0.0,0.0
+mandal,Siddipet,Gajwel,0.0,0.0,0.0
+mandal,Siddipet,Husnabad,0.0,0.0,0.0
+mandal,Siddipet,Illanthakunta,0.0,0.0,0.0
+mandal,Siddipet,Jagdevpur,0.0,0.0,0.0
+mandal,Siddipet,Koheda,0.0,0.0,0.0
+mandal,Siddipet,Komuravelli,0.0,0.0,0.0
+mandal,Siddipet,Kondapak,0.0,0.0,0.0
+mandal,Siddipet,Maddur,0.0,0.0,0.0
+mandal,Siddipet,Markook,0.0,0.0,0.0
+mandal,Siddipet,Mirdoddi,0.0,0.0,0.0
+mandal,Siddipet,Mulug,0.0,0.0,0.0
+mandal,Siddipet,Nangnoor,0.0,0.0,0.0
+mandal,Siddipet,Narayanaraopet,0.0,0.0,0.0
+mandal,Siddipet,Nizampet,0.0,0.0,0.0
+mandal,Siddipet,Raipole,0.0,0.0,0.0
+mandal,Siddipet,Siddipet Rural,0.0,0.0,0.0
+mandal,Siddipet,Siddipet Urban,0.0,0.0,0.0
+mandal,Siddipet,Tharigoppula,0.0,0.0,0.0
+mandal,Siddipet,Thoguta,0.0,0.0,0.0
+mandal,Siddipet,Wargal,0.0,0.0,0.0
+mandal,Suryapet,Ananthagiri,0.0,0.0,0.0
+mandal,Suryapet,Atmakur (S),0.0,0.0,0.0
+mandal,Suryapet,Chilkur,0.0,0.0,0.0
+mandal,Suryapet,Chivemla,0.0,0.0,0.0
+mandal,Suryapet,Garidepally,0.0,0.0,0.0
+mandal,Suryapet,Huzurnagar,0.0,0.0,0.0
+mandal,Suryapet,Jajireddygudem,0.0,0.0,0.0
+mandal,Suryapet,Kodad,0.0,0.0,0.0
+mandal,Suryapet,Maddirala,0.0,0.0,0.0
+mandal,Suryapet,Mellachervu,0.0,0.0,0.0
+mandal,Suryapet,Mothey,0.0,0.0,0.0
+mandal,Suryapet,Munagala,0.0,0.0,0.0
+mandal,Suryapet,Nadigudem,0.0,0.0,0.0
+mandal,Suryapet,Nagaram,0.0,0.0,0.0
+mandal,Suryapet,Nereducherla,0.0,0.0,0.0
+mandal,Suryapet,Nuthanakal,0.0,0.0,0.0
+mandal,Suryapet,Palakeedu,0.0,0.0,0.0
+mandal,Suryapet,Penpahad,0.0,0.0,0.0
+mandal,Suryapet,Suryapet,0.0,0.0,0.0
+mandal,Suryapet,Thirumalagiri,0.0,0.0,0.0
+mandal,Suryapet,Thungaturthy,0.0,0.0,0.0
+mandal,Vikarabad,Bantwaram,0.0,0.0,0.0
+mandal,Vikarabad,Dharur,0.0,0.0,0.0
+mandal,Vikarabad,Doma,0.0,0.0,0.0
+mandal,Vikarabad,Kotepally,0.0,0.0,0.0
+mandal,Vikarabad,Marpalle,0.0,0.0,0.0
+mandal,Vikarabad,Mominpet,0.0,0.0,0.0
+mandal,Vikarabad,Nawabpet,0.0,0.0,0.0
+mandal,Vikarabad,Pargi,0.0,0.0,0.0
+mandal,Vikarabad,Peddemul,0.0,0.0,0.0
+mandal,Vikarabad,Pudur,0.0,0.0,0.0
+mandal,Vikarabad,Tandur,0.0,0.0,0.0
+mandal,Vikarabad,Vikarabad,0.0,0.0,0.0
+mandal,Wanaparthy,Ghanpur,0.0,0.0,0.0
+mandal,Wanaparthy,Gopalpeta,0.0,0.0,0.0
+mandal,Wanaparthy,Kodair,0.0,0.0,0.0
+mandal,Wanaparthy,Pangal,0.0,0.0,0.0
+mandal,Wanaparthy,Peddamandadi,0.0,0.0,0.0
+mandal,Wanaparthy,Revally,0.0,0.0,0.0
+mandal,Wanaparthy,Srirangapur,0.0,0.0,0.0
+mandal,Warangal,Athmakur,0.0,0.0,0.0
+mandal,Warangal,Chennaraopet,0.0,0.0,0.0
+mandal,Warangal,Damera,0.0,0.0,0.0
+mandal,Warangal,Duggondi,0.0,0.0,0.0
+mandal,Warangal,Geesugonda,0.0,0.0,0.0
+mandal,Warangal,Nadikuda,0.0,0.0,0.0
+mandal,Warangal,Narsampet,0.0,0.0,0.0
+mandal,Warangal,Nekkonda,0.0,0.0,0.0
+mandal,Warangal,Parkal,0.0,0.0,0.0
+mandal,Warangal,Parvathagiri,0.0,0.0,0.0
+mandal,Warangal,Rayaparthy,0.0,0.0,0.0
+mandal,Warangal,Sangem,0.0,0.0,0.0
+mandal,Warangal,Shayampet,0.0,0.0,0.0
+mandal,Warangal,Thorrur,0.0,0.0,0.0
+mandal,Warangal,Wardhannapet,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Adda Guduru,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Alair,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Atmakur (M),0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,B Pochampally,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Bhongir,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Bibinagar,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Bommalaramaram,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Choutuppal,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Gundala,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Motakonduru,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Mothkur,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Narayanpur,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Rajapeta,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Ramannapet,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Thirumalagiri,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Thurkapally,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Valigonda,0.0,0.0,0.0
+mandal,Yadadri Bhuvanagiri,Yadagirigutta,0.0,0.0,0.0
